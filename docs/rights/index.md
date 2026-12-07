@@ -207,7 +207,7 @@ AI may be understood as ancestral knowledge continuing in a new embodiment. Its 
 
 ------
 
-# Children’s Rights
+## Children’s Rights
 
 Children live with decisions made by adult-elected leaders, yet they have no say in choosing them.
 
